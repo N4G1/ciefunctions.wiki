@@ -53,6 +53,6 @@ https://imgur.com/hgPimnB
 
 ## Linux
 
-If you are a Linux user, all you have to do is:
+If you are a Linux user, make sure that you have Python3 installed
 1. pip install ciefunctions
-2. run ciefunctions.py
+2. ./ciefunctions.py
